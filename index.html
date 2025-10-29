@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Responsive Portfolio Mahmood Khan</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.15.1/devicon.min.css">
+</head>
+<body>
+    <!-- Header Section Tag for Portfolio -->
+    <header>
+        <a href="#" class="logo"><span>MahmoodKhan</span></a>
+        <ul class="nav-links">
+            <li><a href="#about">About</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+            <li><a href="#experience">Experience</a></li>
+        </ul>
+        <i class="fa-solid fa-bars" id="menu-icon"></i>
+        <button class="visit-btn" onclick="window.open('https://github.com/codingwithmahmo', '_blank')">Visit Github</button>
+    </header>
+
+    <!-- Contains about page content -->
+    <section id="about" class="about">
+        <div class="about-container">
+            <img src="momo_profilepicture.png" alt="Mahmood Khan">
+            <div class="info-box">
+                <div class="text">
+                    <h3>Hi, I'm</h3>
+                    <h1>Mahmood</h1>
+                    <span>A Full Stack Developer</span>
+                </div>
+
+                <div class="btn-group">
+                    <div class="btn">Download CV</div>
+                    <div class="btn" onclick="window.open('https://linktr.ee/itsmahmood')">Contact</div>
+                </div>
+
+                <div class="socials">
+                    <i class="fa-brands fa-github" onclick="window.open('https://github.com/codingwithmahmo')"></i>
+                    <i class="fa-brands fa-linkedin" onclick="window.open('https://www.linkedin.com/in/mahmoodkhan9517/')"></i>
+                </div>
+            </div>
+            <div class="skills-marquee">
+                <h2 class="skills-title">Technical Skills</h2>
+                <div class="marquee-content">
+                    <div class="marquee-item">
+                        <i class="devicon-python-plain colored"></i>
+                        <span>Python</span>
+                    </div>
+                    <div class="marquee-item">
+                        <i class="devicon-html5-plain colored"></i>
+                        <span>HTML</span>
+                    </div>
+                    <div class="marquee-item">
+                        <i class="devicon-css3-plain colored"></i>
+                        <span>CSS</span>
+                    </div>
+                    <div class="marquee-item">
+                        <i class="devicon-javascript-plain colored"></i>
+                        <span>JavaScript</span>
+                    </div>
+                    <div class="marquee-item">
+                        <i class="devicon-php-plain colored"></i>
+                        <span>PHP</span>
+                    </div>
+                    <!-- Duplicate items for smooth infinite scroll -->
+                    <div class="marquee-item">
+                        <i class="devicon-python-plain colored"></i>
+                        <span>Python</span>
+                    </div>
+                    <div class="marquee-item">
+                        <i class="devicon-html5-plain colored"></i>
+                        <span>HTML</span>
+                    </div>
+                    <div class="marquee-item">
+                        <i class="devicon-css3-plain colored"></i>
+                        <span>CSS</span>
+                    </div>
+                    <div class="marquee-item">
+                        <i class="devicon-javascript-plain colored"></i>
+                        <span>JavaScript</span>
+                    </div>
+                    <div class="marquee-item">
+                        <i class="devicon-php-plain colored"></i>
+                        <span>PHP</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Experience Section -->
+    <section id="experience" class="experience">
+        <h2 class="section-title">Experience</h2>
+        <div class="experience-info">
+            <div class="grid">
+                <!-- Grid Card 01 -->
+                <div class="grid-card">
+                    <i class="fa-brands fa-python"></i>
+                    <span>Python Programming</span>
+                    <h3>1 year</h3>
+                    <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. 
+                        Sapiente corrupti incidunt accusamus ipsam saepe assumenda 
+                        quas officiis minus, nulla dicta?</p>
+                </div>
+
+                <!-- Grid Card 02 -->
+                <div class="grid-card">
+                    <i class="fa-solid fa-mobile"></i>
+                    <span>Mobile App Development</span>
+                    <h3>1 year</h3>
+                    <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. 
+                        Sapiente corrupti incidunt accusamus ipsam saepe assumenda 
+                        quas officiis minus, nulla dicta?</p>
+                </div>
+
+                <!-- Grid Card 03 -->
+                <div class="grid-card">
+                    <i class="fa-solid fa-code"></i>
+                    <span>UI/UX Designing</span>
+                    <h3>1 year</h3>
+                    <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. 
+                        Sapiente corrupti incidunt accusamus ipsam saepe assumenda 
+                        quas officiis minus, nulla dicta?</p>
+                </div>
+
+                <!-- Grid Card 04 -->
+                <div class="grid-card">
+                    <i class="fa-solid fa-code"></i>
+                    <span>Web Development</span>
+                    <h3>2 years</h3>
+                    <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. 
+                        Sapiente corrupti incidunt accusamus ipsam saepe assumenda 
+                        quas officiis minus, nulla dicta?</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Sections -->
+    <section id="projects" class="projects">
+        <h2 class="section-title">Recent Projects</h2>
+        <div class="project-carousel-container">
+            <button class="carousel-btn prev-btn">
+                <i class="fa-solid fa-chevron-left"></i>
+            </button>
+            
+            <div class="project-carousel">
+                <div class="carousel-track">
+                    <!-- Project 1 Card -->
+                    <div class="project-card current-slide">
+                        <img src="project1_dribble.png" alt="Project X Screenshot">
+                        <h3>Project X</h3>
+                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. 
+                            Illo quod dolor temporibus, a quas reprehenderit! 
+                            Impedit explicabo aliquam fugit nulla.</p>
+                        <div class="btn-group">
+                            <div class="btn">Live Demo</div>
+                            <div class="btn">Github Repo</div>
+                        </div>
+                    </div>
+                    
+                    <!-- Project 02 Card -->
+                    <div class="project-card">
+                        <img src="project2_dribble.png" alt="Project Y Screenshot">
+                        <h3>Project Y</h3>
+                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. 
+                            Illo quod dolor temporibus, a quas reprehenderit! 
+                            Impedit explicabo aliquam fugit nulla.</p>
+                        <div class="btn-group">
+                            <div class="btn">Live Demo</div>
+                            <div class="btn">Github Repo</div>
+                        </div>
+                    </div>
+
+                    <!-- Project 03 Card -->
+                    <div class="project-card">
+                        <img src="project3_dribble.png" alt="Project Z Screenshot">
+                        <h3>Project Z</h3>
+                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. 
+                            Illo quod dolor temporibus, a quas reprehenderit! 
+                            Impedit explicabo aliquam fugit nulla.</p>
+                        <div class="btn-group">
+                            <div class="btn">Live Demo</div>
+                            <div class="btn">Github Repo</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <button class="carousel-btn next-btn">
+                <i class="fa-solid fa-chevron-right"></i>
+            </button>
+        </div>
+
+        <!-- Carousel Navigation Dots -->
+        <div class="carousel-dots">
+            <span class="dot active" data-index="0"></span>
+            <span class="dot" data-index="1"></span>
+            <span class="dot" data-index="2"></span>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="input-box">
+            <h2 class="section-title">Contact Me</h2>
+            <div class="input">
+                <input type="text" placeholder="example@gmail.com">
+                <i class="fa-solid fa-envelope"></i>
+            </div>
+            <div class="btn">Submit</div>
+        </div>
+    </section>
+
+    <!-- Footer Section -->
+    <footer>
+        <ul>
+            <li><a href="#about">About </a></li>
+            <li><a href="#contact">Contact</a></li>
+            <li><a href="#experience">Experience</a></li>
+            <li><a href="#projects">Projects</a></li>
+        </ul>
+
+        <p class="copyright">© All Rights Reserved | Mahmood Khan</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
